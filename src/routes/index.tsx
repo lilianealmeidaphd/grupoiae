@@ -314,10 +314,10 @@ function LandingPage() {
 
       {/* AUTHORITY */}
       <Section>
-        <div className="mx-auto max-w-6xl grid md:grid-cols-2 gap-14 items-center">
-          <div className="relative">
-            <div className="overflow-hidden rounded-[2rem] border border-wine/20 shadow-xl">
-              <img src={lilianeHero} alt="Liliane Almeida, PhD" loading="lazy" className="w-full h-auto" />
+        <div className="mx-auto max-w-6xl grid md:grid-cols-[minmax(0,1fr)_1.4fr] gap-14 items-stretch">
+          <div className="relative self-stretch">
+            <div className="overflow-hidden rounded-[2rem] border border-wine/20 shadow-xl h-full max-h-[520px]">
+              <img src={lilianeHero} alt="Liliane Almeida, PhD" loading="lazy" className="w-full h-full object-cover" />
             </div>
           </div>
           <div>
