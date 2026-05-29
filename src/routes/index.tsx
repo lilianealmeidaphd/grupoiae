@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Check, Star, Quote, ArrowRight, Sparkles, Crown, Target, Award, MessageCircle, Instagram } from "lucide-react";
-import lilianeHero from "@/assets/liliane-hero.jpg";
+import lilianeHero from "@/assets/liliane-photo.jpg";
+import laLogo from "@/assets/la-logo.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -14,7 +15,8 @@ export const Route = createFileRoute("/")({
   component: LandingPage,
 });
 
-const CTA_URL = "#aplicacao";
+const CTA_URL = "https://www.asaas.com/c/ytsn4ixjalz69441";
+const WHATSAPP_URL = "https://wa.me/message/3PSZJIU6KSABD1";
 
 function MarqueeBar() {
   const item = (
@@ -51,6 +53,8 @@ function CtaButton({ children }: { children: React.ReactNode }) {
   return (
     <a
       href={CTA_URL}
+      target="_blank"
+      rel="noreferrer"
       className="btn-cta inline-flex items-center justify-center gap-2 rounded-full px-8 py-5 text-base md:text-lg font-bold uppercase tracking-wider"
     >
       {children}
@@ -86,7 +90,7 @@ function LandingPage() {
           <div className="relative">
             <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-gold/30 to-wine/20 blur-2xl" aria-hidden />
             <div className="relative overflow-hidden rounded-[2rem] border border-wine/20 shadow-2xl">
-              <img src={lilianeHero} alt="Liliane Almeida, PhD — mentora de posicionamento profissional" width={1024} height={1024} className="w-full h-auto" />
+              <img src={lilianeHero} alt="Liliane Almeida, PhD — mentora de posicionamento profissional" className="w-full h-auto" />
             </div>
             <div className="absolute -bottom-6 -left-6 bg-ink text-cream rounded-2xl px-5 py-4 shadow-xl rotate-[-3deg]">
               <div className="font-display text-2xl leading-none text-gold">IAE</div>
@@ -186,6 +190,7 @@ function LandingPage() {
           </div>
           <div className="grid md:grid-cols-2 gap-6">
             {[
+              { name: "Angela", role: "Mentorada — retorno ao mercado de trabalho", text: "Prof, boa noite! Estou passando para agradecer por todo o aprendizado que me passou, todos os ensinamentos e conselhos que fizeram eu chegar onde estou hoje. Saí do mercado de trabalho com medo devido à minha filha de 1 ano, mas em menos de meses retornei ao mercado e claro, usando todos os ensinamentos aplicados em aula! Gratidão eterna, Li." },
               { name: "Joice Oliveira, CEA", role: "Fixed Income | Product Manager — Itaú Unibanco", text: "Tive a oportunidade de ser mentorada pela Liliane no processo de adaptação à minha nova função como gestora! Sua experiência, visão estratégica de gestão, atenção aos detalhes e um trabalho muito dedicado e direcionado às minhas reais necessidades, ajudaram significativamente a lidar com os meus novos desafios!" },
               { name: "Luiza Maia", role: "Consultora ESG | +10 anos de mercado", text: "Ela é uma mentora única. Dedicada ao processo, superou as minhas expectativas, atenciosa às minhas reais necessidades de desenvolvimento, usou as ferramentas e técnicas adequadas para me apoiar a potencializar o meu negócio e carreira." },
               { name: "Marina Souza Meuli", role: "Artista Plástica • Palestrante Internacional", text: "Que maravilhoso poder ser ensinada na mentoria da Liliane! Ela não apenas demonstra ser uma profissional qualificada, mas também se destaca pelo interesse genuíno e por um método de ensino eficaz que traz resultados imediatos." },
@@ -221,9 +226,9 @@ function LandingPage() {
 
           <div className="grid md:grid-cols-2 gap-5">
             {[
-              { t: "4 Consultorias Individuais com Liliane Almeida", d: "Diagnóstico completo, plano de ação, desenvolvimento de identidade profissional e PDI de ascensão estratégica." },
+              { t: "4 Consultorias com Liliane Almeida", d: "Diagnóstico completo, plano de ação, desenvolvimento de identidade profissional e PDI de ascensão estratégica." },
               { t: "12 Encontros em Grupo", d: "Mentorias quinzenais focadas em liderança, comunicação, autoridade, imagem e posicionamento estratégico." },
-              { t: "Currículo 30K + LinkedIn de Autoridade", d: "Currículo executivo, LinkedIn otimizado e narrativa profissional estratégica." },
+              { t: "Currículo de Alto Valor + LinkedIn de Autoridade", d: "Currículo executivo, LinkedIn otimizado e narrativa profissional estratégica." },
               { t: "Diagnóstico de Perfil e Potencial de Liderança", d: "Mapeamento de perfil comportamental, potenciais ocultos, ambiente ideal e estilo de liderança." },
               { t: "Área de Membros por 12 Meses", d: "Trilha de identidade profissional, comunicação de influência, biblioteca de microtreinamentos e templates práticos." },
               { t: "Grupo VIP no WhatsApp", d: "Networking estratégico, suporte, direcionamentos rápidos e troca com profissionais de alto nível." },
@@ -261,50 +266,63 @@ function LandingPage() {
         </div>
       </Section>
 
-      {/* PRICE / OFFER */}
-      <Section id="aplicacao">
-        <div className="mx-auto max-w-3xl">
-          <div className="bg-card rounded-[2rem] border border-wine/20 shadow-2xl p-8 md:p-14 text-center relative overflow-hidden">
-            <div className="absolute -top-20 -right-20 size-64 rounded-full bg-wine/10 blur-3xl" aria-hidden />
-            <Eyebrow>Sua aplicação</Eyebrow>
-            <h2 className="mt-6 font-display text-4xl md:text-5xl text-balance">Se contratasse tudo isso separadamente…</h2>
-            <p className="mt-6 text-muted-foreground">Consultorias individuais, LinkedIn executivo, currículo, diagnóstico, mentoria em grupo, plano de ascensão, área de membros e suporte personalizado.</p>
+      {/* HIGHLIGHTED ONE-LINER */}
+      <section className="bg-wine text-cream px-6 md:px-10 py-10 border-y-4 border-gold">
+        <p className="mx-auto max-w-6xl text-center font-display text-3xl md:text-5xl italic leading-tight">
+          Se contratasse tudo isso separadamente…
+        </p>
+      </section>
 
-            <div className="my-10 flex flex-col items-center gap-2">
-              <span className="text-sm uppercase tracking-widest text-muted-foreground">Investimento equivalente</span>
-              <span className="font-display text-3xl line-through text-muted-foreground/60">R$ 20.000+</span>
-              <span className="text-sm uppercase tracking-widest text-wine font-semibold mt-4">Hoje, em condição especial</span>
-              <span className="font-display text-6xl md:text-7xl text-wine">Aplicação aberta</span>
+      {/* PRICE / OFFER — FULL WIDTH */}
+      <Section id="aplicacao" className="bg-cream">
+        <div className="w-full">
+          <div className="bg-card border-y border-wine/20 shadow-2xl p-8 md:p-14 text-center relative overflow-hidden">
+            <div className="absolute -top-32 -right-32 size-96 rounded-full bg-wine/10 blur-3xl" aria-hidden />
+            <div className="absolute -bottom-32 -left-32 size-96 rounded-full bg-gold/10 blur-3xl" aria-hidden />
+            <div className="relative mx-auto max-w-4xl">
+              <Eyebrow>Sua aplicação</Eyebrow>
+              <h2 className="mt-6 font-display text-4xl md:text-5xl text-balance">Tudo isso, em uma condição única.</h2>
+              <p className="mt-6 text-muted-foreground max-w-2xl mx-auto">Consultorias individuais, LinkedIn executivo, currículo, diagnóstico, mentoria em grupo, plano de ascensão, área de membros e suporte personalizado.</p>
+
+              <div className="my-10 flex flex-col items-center gap-1">
+                <span className="text-sm uppercase tracking-widest text-muted-foreground">Investimento equivalente</span>
+                <span className="font-display text-3xl line-through text-muted-foreground/60">R$ 20.000+</span>
+                <span className="text-sm uppercase tracking-widest text-wine font-semibold mt-6">Hoje, em condição especial</span>
+                <div className="font-display text-7xl md:text-8xl text-wine leading-none">
+                  R$ <span className="tabular-nums">997</span>
+                </div>
+                <span className="text-sm text-muted-foreground mt-2">à vista — ou parcelado no cartão</span>
+              </div>
+
+              <CtaButton>Quero entrar para o Método IAE</CtaButton>
+              <p className="mt-6 text-xs uppercase tracking-widest text-muted-foreground">Vagas limitadas • Acesso imediato</p>
             </div>
-
-            <CtaButton>Quero entrar para o Método IAE</CtaButton>
-            <p className="mt-6 text-xs uppercase tracking-widest text-muted-foreground">Vagas limitadas • Processo seletivo</p>
           </div>
         </div>
       </Section>
 
-      {/* SERIOUS TALK */}
-      <Section className="bg-wine text-cream">
+      {/* SERIOUS TALK — reduced spacing */}
+      <section className="bg-wine text-cream px-6 md:px-10 py-12 md:py-16">
         <div className="mx-auto max-w-4xl">
           <Eyebrow><span className="text-gold">Uma conversa séria</span></Eyebrow>
-          <h2 className="mt-6 font-display text-4xl md:text-6xl leading-tight text-balance">
+          <h2 className="mt-4 font-display text-3xl md:text-5xl leading-tight text-balance">
             O mercado <em className="text-gold">não premia</em> esforço silencioso.
           </h2>
-          <p className="mt-8 text-lg md:text-xl text-cream/85 leading-relaxed">
+          <p className="mt-5 text-base md:text-lg text-cream/85 leading-relaxed">
             Enquanto você espera reconhecimento espontâneo, outras pessoas estão aprendendo a construir influência, comunicar valor, ocupar espaço e serem percebidas como liderança.
           </p>
-          <p className="mt-8 font-display text-2xl md:text-3xl italic text-gold text-balance">
+          <p className="mt-5 font-display text-xl md:text-2xl italic text-gold text-balance">
             Você vai continuar sendo apenas "quem resolve tudo"… ou vai finalmente ocupar o lugar que sua competência merece?
           </p>
         </div>
-      </Section>
+      </section>
 
       {/* AUTHORITY */}
       <Section>
         <div className="mx-auto max-w-6xl grid md:grid-cols-2 gap-14 items-center">
           <div className="relative">
             <div className="overflow-hidden rounded-[2rem] border border-wine/20 shadow-xl">
-              <img src={lilianeHero} alt="Liliane Almeida, PhD" loading="lazy" width={1024} height={1024} className="w-full h-auto" />
+              <img src={lilianeHero} alt="Liliane Almeida, PhD" loading="lazy" className="w-full h-auto" />
             </div>
           </div>
           <div>
@@ -359,22 +377,22 @@ function LandingPage() {
 
       {/* FOOTER */}
       <footer className="bg-ink text-cream/80 px-6 md:px-10 py-16">
-        <div className="mx-auto max-w-6xl grid md:grid-cols-3 gap-10">
+        <div className="mx-auto max-w-6xl grid md:grid-cols-3 gap-10 items-start">
           <div>
-            <div className="font-display text-3xl text-cream">Método IAE</div>
-            <p className="mt-2 text-sm text-cream/60">Identidade • Autoridade • Posicionamento</p>
-            <p className="mt-6 text-sm leading-relaxed">Mentoria estratégica para profissionais e líderes que querem reconhecimento, crescimento, autoridade e valorização profissional.</p>
+            <img src={laLogo} alt="Liliane Almeida — Liderança e Gestão de Pessoas" className="w-44 h-auto mb-5" />
+            <p className="text-sm leading-relaxed">Mentoria estratégica para profissionais e líderes que querem reconhecimento, crescimento, autoridade e valorização profissional.</p>
+            <p className="mt-4 text-sm text-cream/60">Método IAE — Identidade • Autoridade • Posicionamento</p>
           </div>
           <div>
             <h4 className="font-display text-xl text-gold mb-4">Suporte oficial</h4>
             <ul className="space-y-2 text-sm">
-              <li className="flex items-center gap-2"><MessageCircle className="size-4 text-gold" /> WhatsApp: <a href="https://wa.me/5511913438280" className="hover:text-cream underline-offset-4 hover:underline">(11) 91343-8280</a></li>
+              <li className="flex items-center gap-2"><MessageCircle className="size-4 text-gold" /> <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="hover:text-cream underline-offset-4 hover:underline">Falar no WhatsApp</a></li>
               <li className="flex items-center gap-2"><Instagram className="size-4 text-gold" /> <a href="https://www.instagram.com/lilianealmeida.phd/" target="_blank" rel="noreferrer" className="hover:text-cream underline-offset-4 hover:underline">@lilianealmeida.phd</a></li>
             </ul>
           </div>
           <div>
             <h4 className="font-display text-xl text-gold mb-4">Mentora</h4>
-            <p className="text-sm leading-relaxed">Liliane Almeida, PhD — Mentora de carreira, posicionamento e autoridade profissional.</p>
+            <p className="text-sm leading-relaxed">Liliane Almeida, PhD — Mentora de carreira, posicionamento e autoridade profissional. CRA 5-000121.</p>
           </div>
         </div>
         <div className="mx-auto max-w-6xl mt-12 pt-8 border-t border-cream/10 text-xs text-cream/50 flex flex-col md:flex-row gap-3 justify-between">
