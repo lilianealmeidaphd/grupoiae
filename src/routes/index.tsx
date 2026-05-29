@@ -87,14 +87,14 @@ function LandingPage() {
               </div>
             </div>
           </div>
-          <div className="relative">
-            <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-gold/30 to-wine/20 blur-2xl" aria-hidden />
-            <div className="relative overflow-hidden rounded-[2rem] border border-wine/20 shadow-2xl">
-              <img src={lilianeHero} alt="Liliane Almeida, PhD — mentora de posicionamento profissional" className="w-full h-auto" />
+          <div className="relative mx-auto md:mx-0 w-full max-w-sm self-center">
+            <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-gold/30 to-wine/20 blur-2xl" aria-hidden />
+            <div className="relative overflow-hidden rounded-[2rem] border border-wine/20 shadow-2xl aspect-[4/5]">
+              <img src={lilianeHero} alt="Liliane Almeida, PhD — mentora de posicionamento profissional" className="w-full h-full object-cover" />
             </div>
-            <div className="absolute -bottom-6 -left-6 bg-ink text-cream rounded-2xl px-5 py-4 shadow-xl rotate-[-3deg]">
-              <div className="font-display text-2xl leading-none text-gold">IAE</div>
-              <div className="text-[10px] uppercase tracking-widest mt-1">Identidade • Autoridade • Posicionamento</div>
+            <div className="absolute -bottom-5 -left-5 bg-ink text-cream rounded-2xl px-4 py-3 shadow-xl rotate-[-3deg]">
+              <div className="font-display text-xl leading-none text-gold">IAE</div>
+              <div className="text-[9px] uppercase tracking-widest mt-1">Identidade • Autoridade • Posicionamento</div>
             </div>
           </div>
         </div>
