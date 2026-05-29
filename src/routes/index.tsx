@@ -34,8 +34,8 @@ function MarqueeBar() {
   );
 }
 
-function Section({ children, className = "" }: { children: React.ReactNode; className?: string }) {
-  return <section className={`px-6 md:px-10 py-20 md:py-28 ${className}`}>{children}</section>;
+function Section({ children, className = "", id }: { children: React.ReactNode; className?: string; id?: string }) {
+  return <section id={id} className={`px-6 md:px-10 py-20 md:py-28 ${className}`}>{children}</section>;
 }
 
 function Eyebrow({ children }: { children: React.ReactNode }) {
