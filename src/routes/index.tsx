@@ -266,30 +266,24 @@ function LandingPage() {
         </div>
       </Section>
 
-      {/* HIGHLIGHTED ONE-LINER */}
-      <section className="bg-wine text-cream px-6 md:px-10 py-10 border-y-4 border-gold">
-        <p className="mx-auto max-w-6xl text-center font-display text-3xl md:text-5xl italic leading-tight">
-          Se contratasse tudo isso separadamente…
-        </p>
-      </section>
-
-      {/* PRICE / OFFER — FULL WIDTH */}
-      <Section id="aplicacao" className="bg-cream">
-        <div className="w-full">
-          <div className="bg-card border-y border-wine/20 shadow-2xl p-8 md:p-14 text-center relative overflow-hidden">
+      {/* PRICE / OFFER */}
+      <Section id="aplicacao">
+        <div className="mx-auto max-w-4xl">
+          <div className="bg-card border border-wine/20 rounded-3xl shadow-2xl p-8 md:p-14 text-center relative overflow-hidden">
             <div className="absolute -top-32 -right-32 size-96 rounded-full bg-wine/10 blur-3xl" aria-hidden />
             <div className="absolute -bottom-32 -left-32 size-96 rounded-full bg-gold/10 blur-3xl" aria-hidden />
-            <div className="relative mx-auto max-w-4xl">
+            <div className="relative">
+              <p className="font-display text-xl md:text-2xl italic text-wine/80 mb-2">Se contratasse tudo isso separadamente…</p>
               <Eyebrow>Sua aplicação</Eyebrow>
-              <h2 className="mt-6 font-display text-4xl md:text-5xl text-balance">Tudo isso, em uma condição única.</h2>
+              <h2 className="mt-4 font-display text-4xl md:text-5xl text-balance">Tudo isso, em uma condição única.</h2>
               <p className="mt-6 text-muted-foreground max-w-2xl mx-auto">Consultorias individuais, LinkedIn executivo, currículo, diagnóstico, mentoria em grupo, plano de ascensão, área de membros e suporte personalizado.</p>
 
               <div className="my-10 flex flex-col items-center gap-1">
                 <span className="text-sm uppercase tracking-widest text-muted-foreground">Investimento equivalente</span>
-                <span className="font-display text-3xl line-through text-muted-foreground/60">R$ 20.000+</span>
+                <span className="font-display text-3xl line-through text-muted-foreground/60">R$ 6.000+</span>
                 <span className="text-sm uppercase tracking-widest text-wine font-semibold mt-6">Hoje, em condição especial</span>
                 <div className="font-display text-7xl md:text-8xl text-wine leading-none">
-                  R$ <span className="tabular-nums">997</span>
+                  R$ <span className="tabular-nums">497</span>
                 </div>
                 <span className="text-sm text-muted-foreground mt-2">à vista — ou parcelado no cartão</span>
               </div>
@@ -300,6 +294,7 @@ function LandingPage() {
           </div>
         </div>
       </Section>
+
 
       {/* SERIOUS TALK — reduced spacing */}
       <section className="bg-wine text-cream px-6 md:px-10 py-12 md:py-16">
