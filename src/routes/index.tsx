@@ -374,7 +374,7 @@ function LandingPage() {
       <footer className="bg-ink text-cream/80 px-6 md:px-10 py-16">
         <div className="mx-auto max-w-6xl grid md:grid-cols-3 gap-10 items-start">
           <div>
-            <img src={laLogo} alt="Liliane Almeida — Liderança e Gestão de Pessoas" className="w-44 h-auto mb-5" />
+            <div className="font-display text-3xl text-cream mb-2">Liliane Almeida<span className="text-gold">, PhD</span></div>
             <p className="text-sm leading-relaxed">Mentoria estratégica para profissionais e líderes que querem reconhecimento, crescimento, autoridade e valorização profissional.</p>
             <p className="mt-4 text-sm text-cream/60">Método IAE — Identidade • Autoridade • Posicionamento</p>
           </div>
