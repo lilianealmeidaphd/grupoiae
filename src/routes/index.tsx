@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Check, Star, Quote, ArrowRight, Sparkles, Crown, Target, Award, MessageCircle, Instagram } from "lucide-react";
 import lilianeHero from "@/assets/liliane-photo.jpg";
-import laLogo from "@/assets/la-logo.png";
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
