@@ -269,7 +269,7 @@ function LandingPage() {
 
           <div className="grid md:grid-cols-2 gap-5">
             {[
-              { t: "4 Consultorias com Liliane Almeida", d: "Diagnóstico completo, plano de ação, desenvolvimento de identidade profissional e PDI de ascensão estratégica." },
+              { t: "Consultoria de Diagnóstico em grupo com Liliane Almeida", d: "Diagnóstico completo, plano de ação, desenvolvimento de identidade profissional e PDI de ascensão estratégica." },
               { t: "12 Encontros em Grupo", d: "Mentorias quinzenais focadas em liderança, comunicação, autoridade, imagem e posicionamento estratégico." },
               { t: "Currículo de Alto Valor + LinkedIn de Autoridade", d: "Currículo executivo, LinkedIn otimizado e narrativa profissional estratégica." },
               { t: "Diagnóstico de Perfil e Potencial de Liderança", d: "Mapeamento de perfil comportamental, potenciais ocultos, ambiente ideal e estilo de liderança." },
