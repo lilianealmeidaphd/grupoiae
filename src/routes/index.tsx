@@ -316,10 +316,10 @@ function LandingPage() {
             <div className="absolute -top-32 -right-32 size-96 rounded-full bg-wine/10 blur-3xl" aria-hidden />
             <div className="absolute -bottom-32 -left-32 size-96 rounded-full bg-gold/10 blur-3xl" aria-hidden />
             <div className="relative">
-              <p className="font-display text-xl md:text-2xl italic text-wine/80 mb-2">Se contratasse tudo isso separadamente…</p>
               <Eyebrow>Sua aplicação</Eyebrow>
+              <p className="mt-4 font-display text-xl md:text-2xl italic text-wine/80">Se contratasse tudo isso separadamente…</p>
               <h2 className="mt-4 font-display text-4xl md:text-5xl text-balance">Tudo isso, em uma condição única.</h2>
-              <p className="mt-6 text-muted-foreground max-w-2xl mx-auto">Consultorias individuais, LinkedIn executivo, currículo, diagnóstico, mentoria em grupo, plano de ascensão, área de membros e suporte personalizado.</p>
+              <p className="mt-6 text-muted-foreground max-w-2xl mx-auto">Consultoria de diagnóstico em grupo, mentorias em grupo, LinkedIn executivo, currículo, minicursos, modelos e ferramentas de liderança, plano de ascensão, área de membros e suporte personalizado.</p>
 
               <div className="my-10 flex flex-col items-center gap-1">
                 <span className="text-sm uppercase tracking-widest text-muted-foreground">Investimento equivalente</span>
