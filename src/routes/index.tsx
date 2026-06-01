@@ -339,6 +339,9 @@ function LandingPage() {
       </Section>
 
 
+      {/* COUNTDOWN */}
+      <CountdownTimer />
+
       {/* SERIOUS TALK — reduced spacing */}
       <section className="bg-wine text-cream px-6 md:px-10 py-12 md:py-16">
         <div className="mx-auto max-w-4xl">
