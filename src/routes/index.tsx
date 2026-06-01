@@ -1,6 +1,49 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Check, Star, Quote, ArrowRight, Sparkles, Crown, Target, Award, MessageCircle, Instagram } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Check, Star, Quote, ArrowRight, Sparkles, Crown, Target, Award, MessageCircle, Instagram, Clock } from "lucide-react";
 import lilianeHero from "@/assets/liliane-photo.jpg";
+
+function CountdownTimer() {
+  const DURATION = 15 * 60 * 1000;
+  const [remaining, setRemaining] = useState(DURATION);
+
+  useEffect(() => {
+    const key = "iae_countdown_start";
+    let start = Number(localStorage.getItem(key));
+    if (!start || Date.now() - start > DURATION) {
+      start = Date.now();
+      localStorage.setItem(key, String(start));
+    }
+    const tick = () => {
+      const left = Math.max(0, DURATION - (Date.now() - start));
+      setRemaining(left);
+    };
+    tick();
+    const id = setInterval(tick, 1000);
+    return () => clearInterval(id);
+  }, []);
+
+  const mm = String(Math.floor(remaining / 60000)).padStart(2, "0");
+  const ss = String(Math.floor((remaining % 60000) / 1000)).padStart(2, "0");
+
+  return (
+    <div className="bg-ink text-cream px-6 md:px-10 py-8 border-y border-gold/30">
+      <div className="mx-auto max-w-4xl flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 text-center">
+        <div className="flex items-center gap-3">
+          <Clock className="size-6 text-gold" />
+          <span className="text-sm md:text-base uppercase tracking-[0.18em] font-semibold text-cream/90">
+            Esta condição expira em
+          </span>
+        </div>
+        <div className="flex items-center gap-2 font-display text-5xl md:text-6xl tabular-nums text-gold leading-none">
+          <span className="bg-cream/10 rounded-xl px-4 py-2 border border-gold/30">{mm}</span>
+          <span className="text-gold/70">:</span>
+          <span className="bg-cream/10 rounded-xl px-4 py-2 border border-gold/30">{ss}</span>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 
 export const Route = createFileRoute("/")({
@@ -226,7 +269,7 @@ function LandingPage() {
 
           <div className="grid md:grid-cols-2 gap-5">
             {[
-              { t: "4 Consultorias com Liliane Almeida", d: "Diagnóstico completo, plano de ação, desenvolvimento de identidade profissional e PDI de ascensão estratégica." },
+              { t: "Consultoria de Diagnóstico em grupo com Liliane Almeida", d: "Diagnóstico completo, plano de ação, desenvolvimento de identidade profissional e PDI de ascensão estratégica." },
               { t: "12 Encontros em Grupo", d: "Mentorias quinzenais focadas em liderança, comunicação, autoridade, imagem e posicionamento estratégico." },
               { t: "Currículo de Alto Valor + LinkedIn de Autoridade", d: "Currículo executivo, LinkedIn otimizado e narrativa profissional estratégica." },
               { t: "Diagnóstico de Perfil e Potencial de Liderança", d: "Mapeamento de perfil comportamental, potenciais ocultos, ambiente ideal e estilo de liderança." },
@@ -273,10 +316,10 @@ function LandingPage() {
             <div className="absolute -top-32 -right-32 size-96 rounded-full bg-wine/10 blur-3xl" aria-hidden />
             <div className="absolute -bottom-32 -left-32 size-96 rounded-full bg-gold/10 blur-3xl" aria-hidden />
             <div className="relative">
-              <p className="font-display text-xl md:text-2xl italic text-wine/80 mb-2">Se contratasse tudo isso separadamente…</p>
               <Eyebrow>Sua aplicação</Eyebrow>
+              <p className="mt-4 font-display text-xl md:text-2xl italic text-wine/80">Se contratasse tudo isso separadamente…</p>
               <h2 className="mt-4 font-display text-4xl md:text-5xl text-balance">Tudo isso, em uma condição única.</h2>
-              <p className="mt-6 text-muted-foreground max-w-2xl mx-auto">Consultorias individuais, LinkedIn executivo, currículo, diagnóstico, mentoria em grupo, plano de ascensão, área de membros e suporte personalizado.</p>
+              <p className="mt-6 text-muted-foreground max-w-2xl mx-auto">Consultoria de diagnóstico em grupo, mentorias em grupo, LinkedIn executivo, currículo, minicursos, modelos e ferramentas de liderança, plano de ascensão, área de membros e suporte personalizado.</p>
 
               <div className="my-10 flex flex-col items-center gap-1">
                 <span className="text-sm uppercase tracking-widest text-muted-foreground">Investimento equivalente</span>
@@ -295,6 +338,9 @@ function LandingPage() {
         </div>
       </Section>
 
+
+      {/* COUNTDOWN */}
+      <CountdownTimer />
 
       {/* SERIOUS TALK — reduced spacing */}
       <section className="bg-wine text-cream px-6 md:px-10 py-12 md:py-16">
