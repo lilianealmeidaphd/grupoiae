@@ -58,7 +58,7 @@ export const Route = createFileRoute("/")({
   component: LandingPage,
 });
 
-const CTA_URL = "https://www.asaas.com/c/ytsn4ixjalz69441";
+const CTA_URL = "https://pay.kiwify.com.br/oaUcUE9";
 const WHATSAPP_URL = "https://wa.me/message/3PSZJIU6KSABD1";
 
 function MarqueeBar() {
