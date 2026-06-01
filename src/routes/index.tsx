@@ -170,9 +170,20 @@ function LandingPage() {
             ))}
           </div>
 
-          <p className="mt-12 font-display text-2xl md:text-3xl italic text-gold text-balance">
-            "Quanto mais competente você é operacionalmente… mais o mercado te prende no operacional."
-          </p>
+          <div className="mt-12 flex flex-col md:flex-row items-center justify-between gap-6">
+            <p className="font-display text-2xl md:text-3xl italic text-gold text-balance">
+              "Quanto mais competente você é operacionalmente… mais o mercado te prende no operacional."
+            </p>
+            <a
+              href={CTA_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="btn-cta inline-flex items-center justify-center gap-2 rounded-full px-8 py-5 text-base md:text-lg font-bold uppercase tracking-wider shrink-0"
+            >
+              Quero me posicionar
+              <ArrowRight className="size-5" />
+            </a>
+          </div>
         </div>
       </Section>
 
@@ -220,6 +231,18 @@ function LandingPage() {
                 </ul>
               </div>
             ))}
+          </div>
+
+          <div className="mt-14 flex justify-center">
+            <a
+              href={CTA_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="btn-cta inline-flex items-center justify-center gap-2 rounded-full px-8 py-5 text-base md:text-lg font-bold uppercase tracking-wider"
+            >
+              Quero ter autoridade
+              <ArrowRight className="size-5" />
+            </a>
           </div>
         </div>
       </Section>
