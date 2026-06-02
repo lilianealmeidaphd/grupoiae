@@ -146,7 +146,7 @@ function LandingPage() {
       {/* PROBLEM */}
       <Section className="bg-ink text-cream">
         <div className="mx-auto max-w-5xl">
-          <Eyebrow><span className="text-gold">A verdade incômoda</span></Eyebrow>
+          <Eyebrow><span className="text-gold">A verdade que incomoda</span></Eyebrow>
           <h2 className="mt-6 font-display text-4xl md:text-6xl leading-tight text-balance">
             O problema não é falta de competência. <span className="text-gold italic">É falta de posicionamento.</span>
           </h2>
