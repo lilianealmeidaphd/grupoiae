@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -34,7 +35,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -77,20 +78,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Ascensão Estratégica: Mentoria para transformar profissionais competentes em líderes reconhecidos." },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Ascensão Estratégica: Mentoria para transformar profissionais competentes em líderes reconhecidos." },
+      { title: "Códigos da Ascensão | Liliane Almeida, PhD" },
+      { name: "description", content: "Curso gravado de desenvolvimento profissional com quatro pilares, exercícios no Notion e uma hora de mentoria individual após a conclusão." },
+      { name: "author", content: "Liliane Almeida, PhD" },
+      { property: "og:title", content: "Códigos da Ascensão | Liliane Almeida, PhD" },
+      { property: "og:description", content: "Curso gravado de desenvolvimento profissional com quatro pilares, exercícios no Notion e uma hora de mentoria individual após a conclusão." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Lovable App" },
-      { name: "twitter:description", content: "Ascensão Estratégica: Mentoria para transformar profissionais competentes em líderes reconhecidos." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/bc71e79b-5f71-465f-8b6d-3665cc99b49d/id-preview-d15d0c6f--3a7f411c-84f1-4139-a6ef-9c78bd7c3dd2.lovable.app-1780323092936.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/bc71e79b-5f71-465f-8b6d-3665cc99b49d/id-preview-d15d0c6f--3a7f411c-84f1-4139-a6ef-9c78bd7c3dd2.lovable.app-1780323092936.png" },
+      { name: "twitter:title", content: "Códigos da Ascensão | Liliane Almeida, PhD" },
+      { name: "twitter:description", content: "Curso gravado de desenvolvimento profissional com quatro pilares, exercícios no Notion e uma hora de mentoria individual após a conclusão." },
     ],
     links: [
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" },
       {
         rel: "stylesheet",
         href: appCss,
@@ -105,7 +104,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="pt-BR">
       <head>
         <HeadContent />
       </head>
