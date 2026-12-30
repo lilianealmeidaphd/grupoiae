@@ -17,7 +17,7 @@ export const Route = createFileRoute("/")({
   component: LandingPage,
 });
 
-const CTA_URL = "https://pay.kiwify.com.br/oaUcUE9";
+const CTA_URL = "https://pay.kiwify.com.br/OxDgUdc";
 const WHATSAPP_URL = "https://wa.me/message/3PSZJIU6KSABD1";
 
 function MarqueeBar() {
@@ -277,7 +277,10 @@ function LandingPage() {
               { q: "O que está incluído no investimento?", a: "O curso gravado Códigos da Ascensão, os exercícios no Notion, uma hora de mentoria individual após a conclusão de todas as aulas e exercícios, o e-book LinkedIn e o e-book 8 Benefícios do Posicionamento Profissional de Destaque." },
             ].map((f) => <details key={f.q} className="group bg-card border border-border rounded-2xl p-6 open:border-wine/40 transition-colors"><summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-xl">{f.q}<span aria-hidden="true" className="shrink-0 text-wine text-2xl group-open:rotate-45 transition-transform">+</span></summary><p className="mt-4 text-muted-foreground leading-relaxed">{f.a}</p></details>)}
           </div>
-          <div className="mt-16 text-center"><CtaButton>Quero começar minha ascensão</CtaButton></div>
+          <div className="mt-16 text-center">
+            <CtaButton>QUERO GARANTIR MINHA VAGA</CtaButton>
+            <p className="mt-4 text-sm font-semibold text-wine">Preço por tempo limitado.</p>
+          </div>
         </div>
       </Section>
       {/* FOOTER */}
